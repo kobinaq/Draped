@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Amara model preview">
+  <rect width="600" height="750" fill="#f5f1e8"/>
+  <rect x="40" y="42" width="520" height="666" rx="18" fill="#17171b"/>
+  <circle cx="300" cy="168" r="56" fill="#8b4d38"/>
+  <path d="M224 252c45-34 107-34 152 0l42 286H182l42-286Z" fill="#f7f3ec"/>
+  <path d="M254 273h92l38 254H216l38-254Z" fill="#b03a48"/>
+  <path d="M200 325c-48 73-60 142-36 207" stroke="#f7f3ec" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M400 325c48 73 60 142 36 207" stroke="#f7f3ec" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M248 602h104" stroke="#c6a15b" stroke-width="10" stroke-linecap="round"/>
+</svg>

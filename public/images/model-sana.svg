@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Sana model preview">
+  <rect width="600" height="750" fill="#17171b"/>
+  <rect x="52" y="40" width="496" height="668" rx="18" fill="#fbfaf7"/>
+  <circle cx="300" cy="160" r="60" fill="#6f3729"/>
+  <path d="M178 256c72-46 172-46 244 0l62 338H116l62-338Z" fill="#8fae9b"/>
+  <path d="M236 260h128l64 322H172l64-322Z" fill="#f5f1e8"/>
+  <path d="M218 352c52 32 108 32 168 0" stroke="#c6a15b" stroke-width="12" fill="none"/>
+  <path d="M204 642h192" stroke="#17171b" stroke-width="14" stroke-linecap="round"/>
+</svg>

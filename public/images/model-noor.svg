@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Noor model preview">
+  <rect width="600" height="750" fill="#eef2ed"/>
+  <rect x="54" y="42" width="492" height="666" rx="18" fill="#fbfaf7"/>
+  <circle cx="302" cy="154" r="54" fill="#b9785d"/>
+  <path d="M220 246h164l68 342H148l72-342Z" fill="#273238"/>
+  <path d="M240 246h124l-18 342H258l-18-342Z" fill="#d9d0c0"/>
+  <path d="M176 330h248" stroke="#8fae9b" stroke-width="18"/>
+  <path d="M170 640h260" stroke="#17171b" stroke-width="16" stroke-linecap="round"/>
+</svg>

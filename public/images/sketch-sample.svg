@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Fashion sketch sample">
+  <rect width="800" height="1000" fill="#fbfaf7"/>
+  <path d="M390 132c50 82 52 150 6 206" stroke="#17171b" stroke-width="6" fill="none"/>
+  <path d="M312 248c56-32 120-31 176 2" stroke="#17171b" stroke-width="7" fill="none"/>
+  <path d="M310 250c-62 168-80 338-54 510" stroke="#17171b" stroke-width="7" fill="none"/>
+  <path d="M490 250c62 168 80 338 54 510" stroke="#17171b" stroke-width="7" fill="none"/>
+  <path d="M256 760c84 54 202 54 288 0" stroke="#17171b" stroke-width="7" fill="none"/>
+  <path d="M322 310c48 38 104 38 156 0" stroke="#b03a48" stroke-width="8" fill="none"/>
+  <path d="M294 410c78 38 144 38 212 0" stroke="#17171b" stroke-width="4" fill="none"/>
+  <path d="M268 540c98 28 186 28 264 0" stroke="#17171b" stroke-width="4" fill="none"/>
+</svg>

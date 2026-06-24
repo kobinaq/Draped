@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Eli model preview">
+  <rect width="600" height="750" fill="#f4f0e7"/>
+  <rect x="48" y="40" width="504" height="668" rx="18" fill="#e3ded2"/>
+  <circle cx="300" cy="160" r="58" fill="#c68b65"/>
+  <path d="M202 252h196l46 334H156l46-334Z" fill="#fbfaf7"/>
+  <path d="M225 298h150l24 288H201l24-288Z" fill="#1f2932"/>
+  <path d="M172 330h256" stroke="#b03a48" stroke-width="14"/>
+  <path d="M222 642h156" stroke="#17171b" stroke-width="14" stroke-linecap="round"/>
+</svg>
